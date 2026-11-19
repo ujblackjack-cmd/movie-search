@@ -37,6 +37,7 @@ def main():
     ap.add_argument("--bm25-only", action="store_true",
                     help="임베딩/Chroma 는 그대로 두고 BM25 인덱스만 다시 만든다 (토크나이저 변경 시)")
     args = ap.parse_args()
+    C.INDEX_DIR.mkdir(parents=True, exist_ok=True)
 
     df = pd.read_parquet(C.CORPUS_PATH)
     if args.limit:
@@ -75,7 +76,7 @@ def main():
             ids=[str(r["id"]) for r in part],
             embeddings=emb.tolist(),
             metadatas=[build_metadata(r) for r in part],
-            documents=[r["doc"] for r in part],
+            # documents=[r["doc"] for r in part],
         )
         print(f"  임베딩 {min(i + CHUNK, len(rows)):,}/{len(rows):,}")
 

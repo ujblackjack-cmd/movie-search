@@ -36,13 +36,14 @@ def main():
     ap.add_argument("question")
     ap.add_argument("--k", type=int, default=5)
     ap.add_argument("--mode", default="hybrid", choices=["hybrid", "vector", "bm25"])
+    ap.add_argument("--quality", type=float, default=0.3, help="평점/투표수 가산 가중치 (0이면 끔)")
     args = ap.parse_args()
 
     query, filters = parse_query(args.question)
     print(f"[검색어] {query}\n[필터] {filters}\n")
 
     searcher = HybridSearcher()
-    results = searcher.search(query, filters, k=args.k, mode=args.mode)
+    results = searcher.search(query, filters, k=args.k, mode=args.mode, quality=args.quality)
     if not results:
         print("조건에 맞는 영화를 찾지 못했어요. 필터(연도, 평점, 장르)를 완화해 보세요.")
         return

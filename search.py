@@ -48,7 +48,8 @@ Schema:
 Rules:
 - query_en: English description of what the user wants (themes, mood, plot, "similar to X").
   Keep person and film names in their original spelling. Do not repeat constraints that are
-  already captured as filters unless they also describe the desired feel.
+  already captured as filters. Never include words about ratings, years or runtime
+  (e.g. "high rated", "2010s", "long"); those belong only in filters.
 - genres: only from {TMDB_GENRES}.
 - language: ISO 639-1 code of the film's ORIGINAL language, only if explicitly requested
   (e.g. Korean movies -> "ko").
@@ -171,9 +172,10 @@ class HybridSearcher:
 
     # ---- 개별 검색기 ----
     def _vector(self, query: str, where, n: int) -> list[int]:
-        emb = self.model.encode([query], normalize_embeddings=True).tolist()
-        res = self.col.query(query_embeddings=emb, n_results=n, where=where)
-        return [int(i) for i in res["ids"][0]]
+        emb = self.model.encode([C.QUERY_PREFIX + query], normalize_embeddings=True).tolist()
+        # Chroma(HNSW)는 요청 개수가 작으면 근사검색 재현율이 떨어진다 -> 넉넉히 가져와서 자른다
+        res = self.col.query(query_embeddings=emb, n_results=max(n, C.ANN_FETCH), where=where)
+        return [int(i) for i in res["ids"][0]][:n]
 
     def _bm25(self, query: str, mask: np.ndarray, n: int) -> list[int]:
         scores = self.bm25.get_scores(tokenize(query))
@@ -194,7 +196,7 @@ class HybridSearcher:
 
     def fuse(self, vec: list[int], bm: list[int], mode: str = "hybrid",
              w_vec: float = 1.0, w_bm25: float = 1.0,
-             quality: float = 0.0) -> list[tuple[int, float]]:
+             quality: float = 0.0, rrf_k: int = C.RRF_K) -> list[tuple[int, float]]:
         """mode: hybrid | vector | bm25.
         quality > 0 이면 최종점수 = (RRF점수/최고점수) + quality * 품질사전점수"""
         if mode == "vector":
@@ -203,7 +205,7 @@ class HybridSearcher:
             lists, ws = [bm], [w_bm25]
         else:
             lists, ws = [vec, bm], [w_vec, w_bm25]
-        ranked = rrf(lists, ws)
+        ranked = rrf(lists, ws, rrf_k)
         if quality and ranked:
             top = ranked[0][1]
             ranked = sorted(
