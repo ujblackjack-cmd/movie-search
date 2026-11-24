@@ -1,0 +1,58 @@
+"""질문 -> (LLM 파싱) -> 하이브리드 검색 -> (LLM 답변). CLI 와 앱이 함께 쓰는 핵심 로직.
+
+LLM 이 안 될 때(무료 한도, 키 없음 등)에도 앱이 멈추지 않도록 단계별로 대체 동작을 합니다.
+  - 파싱 실패 + 영어 질문  : 필터 없이 원문으로 검색
+  - 파싱 실패 + 한국어 질문: 영어 전용 임베딩이라 검색이 의미 없으므로 안내만 반환
+  - 답변 생성 실패         : 검색 결과(카드)만 반환
+"""
+import re
+from dataclasses import dataclass, field
+
+import llm
+from ask import ANSWER_SYSTEM, format_context   # 답변 프롬프트/컨텍스트 포맷은 ask.py 와 공유
+from search import Filters, parse_query
+
+HANGUL = re.compile(r"[가-힣]")
+
+
+@dataclass
+class Recommendation:
+    question: str
+    query: str = ""                                   # 실제 검색에 쓴 영어 검색어
+    filters: Filters = field(default_factory=Filters)
+    results: list[dict] = field(default_factory=list)
+    answer: str = ""
+    notes: list[str] = field(default_factory=list)    # 사용자에게 보여줄 안내(대체 동작 등)
+
+
+def recommend(question: str, searcher, k: int = 5, quality: float = 0.3,
+              answer: bool = True, generate_fn=None) -> Recommendation:
+    """generate_fn(system, user, max_tokens) -> str. 기본은 llm.generate (테스트 때 주입 가능)."""
+    gen = generate_fn or llm.generate
+    rec = Recommendation(question=question)
+
+    query, filters = parse_query(question, gen)
+    # parse_query 는 실패하면 (원문, 빈 필터)를 돌려준다. 한국어 원문이 그대로면 번역 실패다.
+    if HANGUL.search(question) and query == question:
+        rec.notes.append(
+            "한국어 질문을 영어로 바꾸지 못했어요 (LLM 연결 실패 또는 무료 한도 초과). "
+            "지금은 영어로 질문해 주세요."
+        )
+        return rec
+
+    rec.query, rec.filters = query, filters
+    rec.results = searcher.search(query, filters, k=k, quality=quality)
+    if not rec.results:
+        rec.notes.append("조건에 맞는 영화를 찾지 못했어요. 연도, 평점, 장르 조건을 줄여서 다시 물어봐 주세요.")
+        return rec
+
+    if answer:
+        try:
+            rec.answer = gen(
+                ANSWER_SYSTEM,
+                f"Question: {question}\n\nSearch results:\n{format_context(rec.results)}",
+                2048,
+            )
+        except Exception:  # noqa: BLE001
+            rec.notes.append("추천 설명을 만들지 못해 검색 결과만 보여드려요 (LLM 한도 또는 오류).")
+    return rec
