@@ -18,7 +18,7 @@ TOP_CAST = 5
 # ---- 임베딩 ----
 # 다국어(한국어 질문 가능): "BAAI/bge-m3"  (CPU 에선 느림, GPU 권장)
 # 가볍게 영어만: "BAAI/bge-small-en-v1.5"
-EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-m3")
+EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-base-en-v1.5")
 EMBED_BATCH = 32
 
 INDEX_DIR = OUT_DIR / EMBED_MODEL.split("/")[-1]

@@ -52,7 +52,7 @@ def main():
     for k in names[1:]:
         o = runs[k]
         o = o[o["method"] == args.method].set_index(["id", "category"])
-        j = b[["hit", "query"]].join(o["hit"], rsuffix="_other", how="inner")
+        j = b[["hit", "query"]].join(o["hit"].rename("hit_other"), how="inner")
         lost = j[(j["hit"] == 1) & (j["hit_other"] == 0)]
         gained = j[(j["hit"] == 0) & (j["hit_other"] == 1)]
         print(f"=== {names[0]} 대비 {k} ({args.method}): 못 찾게 된 질문 {len(lost)}건, "
