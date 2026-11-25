@@ -2,7 +2,7 @@
 import time
 
 import streamlit as st
-
+import watch as watchlib
 from recommend import recommend
 from search import Filters, HybridSearcher
 
@@ -62,8 +62,26 @@ def poster_url(r: dict):
     p = r.get("poster_path")
     return POSTER + p if isinstance(p, str) and p.startswith("/") else None
 
+def render_watch(info):
+    if info is None:
+        st.caption("🇰🇷 시청 정보를 불러오지 못했어요")
+        return
+    pay = info["rent"] + [b for b in info["buy"] if b not in info["rent"]]
+    free = info["free"] + [a for a in info["ads"] if a not in info["free"]]
+    if info["flatrate"]:
+        st.markdown("📺 **구독** " + ", ".join(info["flatrate"]))
+    if free:
+        st.markdown("🆓 **무료·광고** " + ", ".join(free))
+    if pay:
+        label = "💳 **대여·구매**" if (info["flatrate"] or free) else "💳 **구독 없음 · 대여·구매만 가능**"
+        st.markdown(f"{label} " + ", ".join(pay))
+    if not (info["flatrate"] or free or pay):
+        st.caption("🇰🇷 국내 시청 정보 없음")
+    if info.get("link"):
+        st.markdown(f"[시청처 전체 보기]({info['link']})")
 
-def render_cards(results: list[dict]):
+
+def render_cards(results: list[dict],watch: dict):
     for start in range(0, len(results), 5):
         cols = st.columns(5)
         for col, r in zip(cols, results[start:start + 5]):
@@ -71,9 +89,12 @@ def render_cards(results: list[dict]):
                 url = poster_url(r)
                 if url:
                     st.image(url)
-                st.markdown(f"**{r['title']}** ({r['year']})")
+                title = r["title"] if len(r["title"]) <= 28 else r["title"][:27] + "…"
+                st.markdown(f"**{title}** ({r['year']})", help=r["title"] if title != r["title"] else None)
                 rating = f"⭐ {r['rating']:.1f}" if r.get("rating") else ""
                 st.caption(" · ".join(x for x in (rating, str(r.get("genres") or "")) if x))
+                if r["id"] in watch:
+                    render_watch(watch[r["id"]])                
                 with st.expander("줄거리"):
                     st.write(r.get("overview") or "")
                     if r.get("director"):
@@ -91,7 +112,7 @@ def render_assistant(m: dict):
     if m.get("answer"):
         st.markdown(m["answer"])
     if m.get("results"):
-        render_cards(m["results"])
+        render_cards(m["results"],m.get("watch",{}))
 
 
 def check_limits(q: str):
@@ -114,14 +135,20 @@ with st.sidebar:
     k = st.slider("추천 개수", 3, 10, 5)
     use_answer = st.toggle("AI 추천 설명 생성", value=True,
                            help="끄면 LLM 호출이 질문 해석 1번으로 줄고, 영화 카드만 보여줘요.")
+    if watchlib.enabled():
+        use_watch = st.toggle("시청 가능한 곳 표시 (한국)", value=True,
+                              help="구독/대여/구매처를 보여줘요. TMDB Watch Providers 기반(JustWatch 제공).")
+    else:
+        use_watch = False
+        st.caption("TMDB_API_KEY가 없어 시청 정보는 표시되지 않아요.")
     if st.button("대화 지우기"):
         ss.messages = []
         st.rerun()
     st.divider()
     st.caption("질문은 Google Gemini API로 전송됩니다. 무료 티어 요청은 Google 제품 개선에 "
                "쓰일 수 있으니 개인정보는 입력하지 마세요.")
+    st.caption("Streaming availability data provided by JustWatch (via TMDB). 실제와 다를 수 있어요.")
     st.caption("This product uses the TMDB API but is not endorsed or certified by TMDB.")
-
 # ------------------------------------------------------------------ 본문
 st.title("🎬 영화 추천 챗봇")
 st.caption("줄거리·분위기·감독·연도·평점 조건으로 물어보세요. 한국어와 영어 모두 됩니다.")
@@ -159,9 +186,9 @@ if prompt:
         ss.messages.append({"role": "user", "content": prompt})
         with st.chat_message("assistant"):
             with st.spinner("영화를 찾는 중..."):
-                rec = recommend(prompt, searcher, k=k, quality=quality, answer=use_answer)
+                rec = recommend(prompt, searcher, k=k, quality=quality, answer=use_answer, watch=use_watch)
             msg = {"role": "assistant", "notes": rec.notes, "query": rec.query,
                    "chips": filter_chips(rec.filters), "answer": rec.answer,
-                   "results": rec.results}
+                   "results": rec.results,"watch":rec.watch}
             render_assistant(msg)
         ss.messages.append(msg)
