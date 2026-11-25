@@ -9,8 +9,25 @@ import re
 from dataclasses import dataclass, field
 
 import llm
+import watch as watchlib
 from ask import ANSWER_SYSTEM, format_context   # 답변 프롬프트/컨텍스트 포맷은 ask.py 와 공유
 from search import Filters, parse_query
+
+WATCH_RULE = (
+    "\nEach result may include a 'Where to watch' line. When it does, briefly tell the user where each "
+    "recommended movie can be watched (prefer subscription streaming, otherwise rent/buy). "
+    "Use ONLY the services listed there; if none are listed, say the availability is unknown. "
+    "Never invent services."
+)
+
+
+def context_with_watch(results: list[dict], watch: dict) -> str:
+    """ask.format_context 의 각 영화 블록 끝에 시청 정보 한 줄을 붙인다."""
+    blocks = []
+    for i, r in enumerate(results, 1):
+        base = format_context([r]).replace("[1]", f"[{i}]", 1)
+        blocks.append(base + "\n" + watchlib.summarize(watch.get(r["id"])))
+    return "\n\n".join(blocks)
 
 HANGUL = re.compile(r"[가-힣]")
 
@@ -23,10 +40,11 @@ class Recommendation:
     results: list[dict] = field(default_factory=list)
     answer: str = ""
     notes: list[str] = field(default_factory=list)    # 사용자에게 보여줄 안내(대체 동작 등)
+    watch: dict= field(default_factory=dict)      # TMDB id -> 시청 정보(조회 실패면 None)
 
 
 def recommend(question: str, searcher, k: int = 5, quality: float = 0.3,
-              answer: bool = True, generate_fn=None) -> Recommendation:
+              answer: bool = True, generate_fn=None, watch:bool=True) -> Recommendation:
     """generate_fn(system, user, max_tokens) -> str. 기본은 llm.generate (테스트 때 주입 가능)."""
     gen = generate_fn or llm.generate
     rec = Recommendation(question=question)
@@ -46,11 +64,15 @@ def recommend(question: str, searcher, k: int = 5, quality: float = 0.3,
         rec.notes.append("조건에 맞는 영화를 찾지 못했어요. 연도, 평점, 장르 조건을 줄여서 다시 물어봐 주세요.")
         return rec
 
+    if watch and watchlib.enabled() :
+        rec.watch = watchlib.fetch_many([r["id"] for r in rec.results])
+
     if answer:
         try:
+            ctx=context_with_watch(rec.results, rec.watch) if rec.watch else format_context(rec.results)
             rec.answer = gen(
-                ANSWER_SYSTEM,
-                f"Question: {question}\n\nSearch results:\n{format_context(rec.results)}",
+                ANSWER_SYSTEM + (WATCH_RULE if rec.watch else ""),
+                f"Question: {question}\n\nSearch results:\n{ctx}",
                 2048,
             )
         except Exception:  # noqa: BLE001
