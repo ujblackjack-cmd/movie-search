@@ -222,8 +222,9 @@ class HybridSearcher:
         vec, bm = self.retrieve(query, filters, pool,
                                 use_vec=mode in ("hybrid", "vector"),
                                 use_bm25=mode in ("hybrid", "bm25"))
+        ranked = self.fuse(vec,bm,mode,w_vec,w_bm25,quality)
         if exclude_ids:
-            ranked = [(i,s) for i,x in ranked if i not in exclude_ids]
+            ranked = [(i,s) for i,s in ranked if i not in exclude_ids]
 
         out = []
         for _id, score in ranked[:k]:
