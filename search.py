@@ -237,3 +237,28 @@ class HybridSearcher:
                 "bm25_rank": bm.index(_id) + 1 if _id in bm else None,
             })
         return out
+
+    def search_similar(self, seed_id: int, filters: Filters | None = None, k: int = 10,
+                       quality: float = 0.0, exclude_ids: set | None = None) -> list[dict]:
+        """이 영화와 비슷한 영화: 인덱스에 저장된 임베딩을 질의 벡터로 그대로 쓴다 (LLM 호출 없음)."""
+        got = self.col.get(ids=[str(int(seed_id))], include=["embeddings"])
+        emb = got.get("embeddings")
+        if emb is None or len(emb) == 0:
+            return []
+        res = self.col.query(query_embeddings=[[float(x) for x in emb[0]]],
+                             n_results=max(C.POOL_SIZE + 1, C.ANN_FETCH),
+                             where=self.build_where(filters or Filters()))
+        skip = {int(seed_id)} | set(exclude_ids or ())
+        vec = [int(i) for i in res["ids"][0] if int(i) not in skip][: C.POOL_SIZE]
+        out = []
+        for _id, score in self.fuse(vec, [], "vector", quality=quality)[:k]:
+            r = self.by_id.loc[_id]
+            out.append({
+                "id": int(_id), "title": r["title"], "year": int(r["year"]),
+                "rating": None if pd.isna(r["rating"]) else float(r["rating"]),
+                "genres": r["genres"], "director": r["director"], "cast": r["cast"],
+                "overview": r["overview"], "poster_path": r["poster_path"],
+                "imdb_id": r["imdb_id"], "score": score,
+                "vec_rank": vec.index(_id) + 1, "bm25_rank": None,
+            })
+        return out
