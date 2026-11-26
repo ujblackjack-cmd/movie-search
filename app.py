@@ -5,6 +5,7 @@ import streamlit as st
 import watch as watchlib
 from recommend import recommend
 from search import Filters, HybridSearcher
+from dataclasses import asdict
 
 MAX_QUESTIONS = 30     # 세션당 질문 상한 (무료 LLM 한도 보호)
 MIN_GAP_SEC = 3        # 연속 질문 최소 간격(초)
@@ -17,6 +18,7 @@ EXAMPLES = [
     "봉준호 감독처럼 사회를 풍자하는 한국 영화",
 ]
 
+FOLLOWUPS = ["다른 영화도 보여줘", "더 어두운 분위기로", "한국 영화만", "1번이랑 비슷한 영화"]
 st.set_page_config(page_title="Movie Chat", page_icon="🎬", layout="wide")
 
 
@@ -35,6 +37,16 @@ ss.setdefault("pending", None)
 def set_pending(q: str):
     ss.pending = q
 
+def build_history() -> list[dict]:
+    """대화 기록에서 '질문 -> 검색어/필터/보여준 영화' 목록을 만든다 (결과가 있었던 턴만, 최근 3턴)."""
+    hist, last_q = [], ""
+    for m in ss.messages:
+        if m["role"] == "user":
+            last_q = m["content"]
+        elif m.get("results"):
+            hist.append({"question": last_q, "query": m.get("query", ""), "filters": m.get("filters") or {},
+                         "shown": [{"id": r["id"], "title": r["title"], "year": r["year"]} for r in m["results"]]})
+    return hist[-3:]
 
 def filter_chips(f: Filters) -> list[str]:
     chips = []
@@ -86,6 +98,7 @@ def render_cards(results: list[dict],watch: dict):
         cols = st.columns(5)
         for col, r in zip(cols, results[start:start + 5]):
             with col:
+                st.caption(f"#{results.index(r)+1}")
                 url = poster_url(r)
                 if url:
                     st.image(url)
@@ -181,6 +194,7 @@ if prompt:
         with st.chat_message("assistant"):
             st.warning(err)
     else:
+        history = build_history()
         ss.n_q += 1
         ss.last_t = time.time()
         ss.messages.append({"role": "user", "content": prompt})
@@ -190,5 +204,11 @@ if prompt:
             msg = {"role": "assistant", "notes": rec.notes, "query": rec.query,
                    "chips": filter_chips(rec.filters), "answer": rec.answer,
                    "results": rec.results,"watch":rec.watch}
+            msg["filters"] = asdict(rec.filters)
             render_assistant(msg)
         ss.messages.append(msg)
+
+if ss.messages and ss.messages[-1]["role"] == "assistant" and ss.messages[-1].get("results"):
+    st.write("이어서 물어보기:")
+    for col, label in zip(st.columns(len(FOLLOWUPS)), FOLLOWUPS):
+        col.button(label, on_click=set_pending, args=(label,))

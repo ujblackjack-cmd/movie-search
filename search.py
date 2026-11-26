@@ -217,12 +217,13 @@ class HybridSearcher:
     def search(self, query: str, filters: Filters | None = None, k: int = 10,
                mode: str = "hybrid", pool: int = C.POOL_SIZE,
                w_vec: float = 1.0, w_bm25: float = 1.0,
-               quality: float = 0.0) -> list[dict]:
+               quality: float = 0.0,exclude_ids: set | None=None) -> list[dict]:
         """mode: 'hybrid' | 'vector' | 'bm25'"""
         vec, bm = self.retrieve(query, filters, pool,
                                 use_vec=mode in ("hybrid", "vector"),
                                 use_bm25=mode in ("hybrid", "bm25"))
-        ranked = self.fuse(vec, bm, mode, w_vec, w_bm25, quality)
+        if exclude_ids:
+            ranked = [(i,s) for i,x in ranked if i not in exclude_ids]
 
         out = []
         for _id, score in ranked[:k]:
