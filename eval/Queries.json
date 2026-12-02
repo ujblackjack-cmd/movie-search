@@ -145,7 +145,7 @@
   "category": "entity",
   "query": "Bong Joon-ho",
   "auto_rel": {
-   "director": "Bong Joon-ho"
+   "director": "Bong Joon"
   }
  },
  {
@@ -230,6 +230,14 @@
    [
     "Black Swan",
     2010
+   ],
+   [
+    "Prisoners", 
+    2013
+   ],
+   [
+    "Split",
+     2017
    ]
   ]
  },

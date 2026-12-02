@@ -3,10 +3,10 @@
 __pycache__/
 *.pyc
 .env
+.env.*
 
 # 데이터와 산출물 (코드로 재생성 가능)
 data/
 artifacts/
-README.md
 .vscode/settings.json
-eval/
+.streamlit/secrets.toml

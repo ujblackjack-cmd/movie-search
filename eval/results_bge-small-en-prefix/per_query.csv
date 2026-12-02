@@ -1,0 +1,361 @@
+﻿id,category,method,n_rel,query,top3,hit,recall,mrr,ndcg,first_rank
+sem-01,semantic,vector,1,a man who cannot form new memories searches for the person who murdered his wife,Shattered (1991) | Memento (2000) | Fear X (2003),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-01,semantic,bm25,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Bloodshot (2020) | The Amazing Spider-Man 2 (2014),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Rememory (2017) | Tell No One (2006),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid_q15,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Tell No One (2006) | Rememory (2017),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid_q,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Tell No One (2006) | Dark City (1998),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid_q50,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Tell No One (2006) | Dark City (1998),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid_k10,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Rememory (2017) | Shattered (1991),1.0,1.0,1.0,1.0,1.0
+sem-01,semantic,hybrid_k10_q,1,a man who cannot form new memories searches for the person who murdered his wife,Memento (2000) | Tell No One (2006) | Rememory (2017),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,vector,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | Adaptation. (2002) | Lying and Stealing (2019),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,bm25,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,What's the Worst That Could Happen? (2001) | Inception (2010) | Red's Dream (1987),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-02,semantic,hybrid,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | What's the Worst That Could Happen? (2001) | Identity Thief (2013),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,hybrid_q15,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | What's the Worst That Could Happen? (2001) | Identity Thief (2013),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,hybrid_q,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | Identity Thief (2013) | What's the Worst That Could Happen? (2001),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,hybrid_q50,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | Identity Thief (2013) | What's the Worst That Could Happen? (2001),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,hybrid_k10,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | What's the Worst That Could Happen? (2001) | Identity Thief (2013),1.0,1.0,1.0,1.0,1.0
+sem-02,semantic,hybrid_k10_q,1,a thief who steals secrets by entering people's dreams is hired to plant an idea in a businessman's mind,Inception (2010) | What's the Worst That Could Happen? (2001) | Identity Thief (2013),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,vector,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Insomnia (2002) | The Machinist (2004),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,bm25,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Chick Fight (2020) | Monkey Man (2024),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Wanted (2008),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid_q15,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Wanted (2008),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid_q,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Wanted (2008),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid_q50,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Office Space (1999),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid_k10,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Insomnia (2002),1.0,1.0,1.0,1.0,1.0
+sem-03,semantic,hybrid_k10_q,1,an insomniac office worker forms an underground fight club with a charismatic soap salesman,Fight Club (1999) | Monkey Man (2024) | Insomnia (2002),1.0,1.0,1.0,1.0,1.0
+sem-04,semantic,vector,1,a troubled boy who sees dead people is helped by a child psychologist,The Good Son (1993) | It Feeds (2025) | The Sixth Sense (1999),1.0,1.0,0.3333333333333333,0.5,3.0
+sem-04,semantic,bm25,1,a troubled boy who sees dead people is helped by a child psychologist,Shut In (2016) | Raising Cain (1992) | Ghost Town (2008),1.0,1.0,0.1111111111111111,0.3010299956639812,9.0
+sem-04,semantic,hybrid,1,a troubled boy who sees dead people is helped by a child psychologist,A Dark Place (2018) | The Sixth Sense (1999) | Raising Cain (1992),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-04,semantic,hybrid_q15,1,a troubled boy who sees dead people is helped by a child psychologist,The Sixth Sense (1999) | A Dark Place (2018) | Raising Cain (1992),1.0,1.0,1.0,1.0,1.0
+sem-04,semantic,hybrid_q,1,a troubled boy who sees dead people is helped by a child psychologist,The Sixth Sense (1999) | A Dark Place (2018) | Raising Cain (1992),1.0,1.0,1.0,1.0,1.0
+sem-04,semantic,hybrid_q50,1,a troubled boy who sees dead people is helped by a child psychologist,The Sixth Sense (1999) | Raising Cain (1992) | A Dark Place (2018),1.0,1.0,1.0,1.0,1.0
+sem-04,semantic,hybrid_k10,1,a troubled boy who sees dead people is helped by a child psychologist,A Dark Place (2018) | The Sixth Sense (1999) | Raising Cain (1992),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-04,semantic,hybrid_k10_q,1,a troubled boy who sees dead people is helped by a child psychologist,The Sixth Sense (1999) | A Dark Place (2018) | Raising Cain (1992),1.0,1.0,1.0,1.0,1.0
+sem-05,semantic,vector,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Son of a Gun (2014) | Domestic Disturbance (2001) | An Average Little Man (1977),0.0,0.0,0.0,0.0,
+sem-05,semantic,bm25,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,The Godfather (1972) | Inheritance (2020) | 7 Women and a Murder (2021),1.0,1.0,1.0,1.0,1.0
+sem-05,semantic,hybrid,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Family Business (1989) | Knox Goes Away (2024) | Inheritance (2020),1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+sem-05,semantic,hybrid_q15,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Knox Goes Away (2024) | Family Business (1989) | Inheritance (2020),1.0,1.0,0.2,0.38685280723454163,5.0
+sem-05,semantic,hybrid_q,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Knox Goes Away (2024) | Family Business (1989) | The Sicilian Clan (1969),1.0,1.0,0.2,0.38685280723454163,5.0
+sem-05,semantic,hybrid_q50,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Knox Goes Away (2024) | The Sicilian Clan (1969) | Family Business (1989),1.0,1.0,0.2,0.38685280723454163,5.0
+sem-05,semantic,hybrid_k10,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Family Business (1989) | Knox Goes Away (2024) | Inheritance (2020),1.0,1.0,0.2,0.38685280723454163,5.0
+sem-05,semantic,hybrid_k10_q,1,an aging crime family patriarch passes control of his empire to his reluctant youngest son,Family Business (1989) | Knox Goes Away (2024) | The Godfather (1972),1.0,1.0,0.3333333333333333,0.5,3.0
+sem-06,semantic,vector,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | SK1 (2015) | Counter Investigation (2007),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,bm25,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | The Seven Deadly Sins: Cursed by Light (2021) | Marshland (2014),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | SK1 (2015),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid_q15,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | SK1 (2015),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid_q,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | SK1 (2015),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid_q50,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | Fallen (1998),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid_k10,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | SK1 (2015),1.0,1.0,1.0,1.0,1.0
+sem-06,semantic,hybrid_k10_q,1,two detectives hunt a serial killer who stages murders around the seven deadly sins,Se7en (1995) | Mindhunters (2004) | SK1 (2015),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,vector,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,bm25,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | Blade Runner: Black Out 2022 (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid_q15,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid_q,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid_q50,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | Blade Runner: Black Out 2022 (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid_k10,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-07,semantic,hybrid_k10_q,2,a blade runner hunts rogue replicants in a dystopian future Los Angeles,Blade Runner (1982) | Blade Runner 2049 (2017) | 2036: Nexus Dawn (2017),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,vector,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,The Naked Kiss (1964) | Piggy (2022) | Pyewacket (2017),1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+sem-08,semantic,bm25,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | Deep End (1971) | Who's That Girl (1987),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Quiet Girl (2022) | The Naked Kiss (1964),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid_q15,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Quiet Girl (2022) | Hotarubi no Mori e (2011),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid_q,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Quiet Girl (2022) | Hotarubi no Mori e (2011),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid_q50,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Quiet Girl (2022) | Hotarubi no Mori e (2011),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid_k10,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Naked Kiss (1964) | Piggy (2022),1.0,1.0,1.0,1.0,1.0
+sem-08,semantic,hybrid_k10_q,1,a young girl's parents are turned into pigs and she must work in a bathhouse for spirits to free them,Spirited Away (2001) | The Naked Kiss (1964) | Piggy (2022),1.0,1.0,1.0,1.0,1.0
+sem-09,semantic,vector,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,Criminal Activities (2015) | Cash Out (2024) | Double Jeopardy (1999),1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+sem-09,semantic,bm25,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,Papillon (1973) | Felon (2008) | Double Jeopardy (1999),1.0,1.0,0.25,0.43067655807339306,4.0
+sem-09,semantic,hybrid,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,Double Jeopardy (1999) | The Shawshank Redemption (1994) | The Next Three Days (2010),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-09,semantic,hybrid_q15,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,The Shawshank Redemption (1994) | Double Jeopardy (1999) | The Next Three Days (2010),1.0,1.0,1.0,1.0,1.0
+sem-09,semantic,hybrid_q,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,The Shawshank Redemption (1994) | The Next Three Days (2010) | Double Jeopardy (1999),1.0,1.0,1.0,1.0,1.0
+sem-09,semantic,hybrid_q50,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,The Shawshank Redemption (1994) | The Next Three Days (2010) | Double Jeopardy (1999),1.0,1.0,1.0,1.0,1.0
+sem-09,semantic,hybrid_k10,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,Double Jeopardy (1999) | The Shawshank Redemption (1994) | The Next Three Days (2010),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-09,semantic,hybrid_k10_q,1,a banker wrongly convicted of murder befriends a fellow inmate and plans his escape from prison,Double Jeopardy (1999) | The Shawshank Redemption (1994) | The Next Three Days (2010),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-10,semantic,vector,1,a kind man with a low IQ unwittingly takes part in major moments of American history,The Irishman (2019) | 13 Minutes (2015) | Us in the U.S. (2013),0.0,0.0,0.0,0.0,
+sem-10,semantic,bm25,1,a kind man with a low IQ unwittingly takes part in major moments of American history,Fists in the Pocket (1965) | Mr. Peabody & Sherman (2014) | Forrest Gump (1994),1.0,1.0,0.3333333333333333,0.5,3.0
+sem-10,semantic,hybrid,1,a kind man with a low IQ unwittingly takes part in major moments of American history,12 Years a Slave (2013) | The Man Who Knew Too Little (1997) | The Irishman (2019),1.0,1.0,0.125,0.31546487678572877,8.0
+sem-10,semantic,hybrid_q15,1,a kind man with a low IQ unwittingly takes part in major moments of American history,12 Years a Slave (2013) | The Man Who Knew Too Little (1997) | The Irishman (2019),1.0,1.0,0.25,0.43067655807339306,4.0
+sem-10,semantic,hybrid_q,1,a kind man with a low IQ unwittingly takes part in major moments of American history,12 Years a Slave (2013) | The Man Who Knew Too Little (1997) | The Irishman (2019),1.0,1.0,0.25,0.43067655807339306,4.0
+sem-10,semantic,hybrid_q50,1,a kind man with a low IQ unwittingly takes part in major moments of American history,12 Years a Slave (2013) | The Man Who Knew Too Little (1997) | Forrest Gump (1994),1.0,1.0,0.3333333333333333,0.5,3.0
+sem-10,semantic,hybrid_k10,1,a kind man with a low IQ unwittingly takes part in major moments of American history,The Irishman (2019) | Fists in the Pocket (1965) | 13 Minutes (2015),1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+sem-10,semantic,hybrid_k10_q,1,a kind man with a low IQ unwittingly takes part in major moments of American history,The Irishman (2019) | Forrest Gump (1994) | Fists in the Pocket (1965),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-11,semantic,vector,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Solace (2015) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,bm25,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,Red Dragon (2002) | The Silence of the Lambs (1991) | Replicant (2001),1.0,1.0,0.5,0.6309297535714575,2.0
+sem-11,semantic,hybrid,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Mindhunters (2004) | Red Dragon (2002),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,hybrid_q15,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Red Dragon (2002) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,hybrid_q,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Red Dragon (2002) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,hybrid_q50,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Red Dragon (2002) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,hybrid_k10,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Red Dragon (2002) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+sem-11,semantic,hybrid_k10_q,1,a young FBI trainee seeks help from an imprisoned cannibal psychiatrist to catch another serial killer,The Silence of the Lambs (1991) | Red Dragon (2002) | Mindhunters (2004),1.0,1.0,1.0,1.0,1.0
+ent-01,entity,vector,14,Christopher Nolan,The Dark Knight Rises (2012) | Inception (2010) | The Dark Knight (2008),1.0,0.7,1.0,0.78180487222265,1.0
+ent-01,entity,bm25,14,Christopher Nolan,Following (1999) | Doodlebug (1997) | Side by Side (2012),1.0,0.8,1.0,0.804810999209339,1.0
+ent-01,entity,hybrid,14,Christopher Nolan,Inception (2010) | Side by Side (2012) | Following (1999),1.0,0.8,1.0,0.7975167679274937,1.0
+ent-01,entity,hybrid_q15,14,Christopher Nolan,Inception (2010) | Oppenheimer (2023) | Following (1999),1.0,0.9,1.0,0.914856882358379,1.0
+ent-01,entity,hybrid_q,14,Christopher Nolan,Inception (2010) | Oppenheimer (2023) | The Dark Knight Rises (2012),1.0,1.0,1.0,1.0,1.0
+ent-01,entity,hybrid_q50,14,Christopher Nolan,Inception (2010) | The Dark Knight Rises (2012) | Oppenheimer (2023),1.0,1.0,1.0,1.0,1.0
+ent-01,entity,hybrid_k10,14,Christopher Nolan,Inception (2010) | Side by Side (2012) | Following (1999),1.0,0.8,1.0,0.7877736340270854,1.0
+ent-01,entity,hybrid_k10_q,14,Christopher Nolan,Inception (2010) | Following (1999) | The Dark Knight Rises (2012),1.0,0.9,1.0,0.9052116356304493,1.0
+ent-02,entity,vector,14,Quentin Tarantino,Pulp Fiction (1994) | Reservoir Dogs (1991) | Kill Bill: The Whole Bloody Affair (2011),1.0,0.6,1.0,0.715550648768261,1.0
+ent-02,entity,bm25,14,Quentin Tarantino,Reservoir Dogs (1991) | Grindhouse (2007) | Sly (2023),1.0,0.8,1.0,0.7951657524814092,1.0
+ent-02,entity,hybrid,14,Quentin Tarantino,Reservoir Dogs (1991) | Kill Bill: The Whole Bloody Affair (2011) | Pulp Fiction (1994),1.0,0.9,1.0,0.9216017310213247,1.0
+ent-02,entity,hybrid_q15,14,Quentin Tarantino,Kill Bill: The Whole Bloody Affair (2011) | Pulp Fiction (1994) | Django Unchained (2012),1.0,0.9,1.0,0.9305687780632227,1.0
+ent-02,entity,hybrid_q,14,Quentin Tarantino,Pulp Fiction (1994) | Django Unchained (2012) | Kill Bill: The Whole Bloody Affair (2011),1.0,0.9,1.0,0.9305687780632227,1.0
+ent-02,entity,hybrid_q50,14,Quentin Tarantino,Pulp Fiction (1994) | Django Unchained (2012) | Kill Bill: Vol. 2 (2004),1.0,0.9,1.0,0.9363792118010483,1.0
+ent-02,entity,hybrid_k10,14,Quentin Tarantino,Reservoir Dogs (1991) | Kill Bill: The Whole Bloody Affair (2011) | Pulp Fiction (1994),1.0,0.8,1.0,0.84860265890399,1.0
+ent-02,entity,hybrid_k10_q,14,Quentin Tarantino,Kill Bill: The Whole Bloody Affair (2011) | Pulp Fiction (1994) | Reservoir Dogs (1991),1.0,0.9,1.0,0.9305687780632227,1.0
+ent-03,entity,vector,9,Bong Joon-ho,Benny & Joon (1993) | Kal Ho Naa Ho (2003) | Raging Fire (2021),1.0,0.2222222222222222,0.25,0.17537722349737472,4.0
+ent-03,entity,bm25,9,Bong Joon-ho,Barking Dogs Never Bite (2000) | The Host (2006) | Memories of Murder (2003),1.0,1.0,1.0,1.0,1.0
+ent-03,entity,hybrid,9,Bong Joon-ho,Memories of Murder (2003) | Barking Dogs Never Bite (2000) | Kal Ho Naa Ho (2003),1.0,0.6666666666666666,1.0,0.7175914350192787,1.0
+ent-03,entity,hybrid_q15,9,Bong Joon-ho,Memories of Murder (2003) | Mother (2009) | Kal Ho Naa Ho (2003),1.0,0.6666666666666666,1.0,0.7042876419925926,1.0
+ent-03,entity,hybrid_q,9,Bong Joon-ho,Memories of Murder (2003) | Mother (2009) | Parasite (2019),1.0,0.6666666666666666,1.0,0.7308823860808565,1.0
+ent-03,entity,hybrid_q50,9,Bong Joon-ho,Memories of Murder (2003) | Mother (2009) | Parasite (2019),1.0,0.6666666666666666,1.0,0.7308823860808565,1.0
+ent-03,entity,hybrid_k10,9,Bong Joon-ho,Memories of Murder (2003) | Barking Dogs Never Bite (2000) | Benny & Joon (1993),1.0,0.6666666666666666,1.0,0.6903205864614782,1.0
+ent-03,entity,hybrid_k10_q,9,Bong Joon-ho,Memories of Murder (2003) | Benny & Joon (1993) | Kal Ho Naa Ho (2003),1.0,0.7777777777777778,1.0,0.7237748791694039,1.0
+ent-04,entity,vector,12,Hayao Miyazaki,Princess Mononoke (1997) | Howl's Moving Castle (2004) | Porco Rosso (1992),1.0,0.8,1.0,0.8512360941594274,1.0
+ent-04,entity,bm25,12,Hayao Miyazaki,Spirited Away (2001) | Castle in the Sky (1986) | The Wind Rises (2013),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Castle in the Sky (1986),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid_q15,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Castle in the Sky (1986),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid_q,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Princess Mononoke (1997),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid_q50,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Princess Mononoke (1997),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid_k10,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Castle in the Sky (1986),1.0,1.0,1.0,1.0,1.0
+ent-04,entity,hybrid_k10_q,12,Hayao Miyazaki,Spirited Away (2001) | Howl's Moving Castle (2004) | Princess Mononoke (1997),1.0,1.0,1.0,1.0,1.0
+ent-05,entity,vector,11,Park Chan-wook,Seobok (2021) | Ken Park (2003) | Rob-B-Hood (2006),1.0,0.4,0.25,0.3316936730892071,4.0
+ent-05,entity,bm25,11,Park Chan-wook,Three... Extremes (2004) | Lady Vengeance (2005) | Thirst (2009),1.0,1.0,1.0,1.0,1.0
+ent-05,entity,hybrid,11,Park Chan-wook,Thirst (2009) | Decision to Leave (2022) | No Other Choice (2025),1.0,0.5,1.0,0.6489315753318465,1.0
+ent-05,entity,hybrid_q15,11,Park Chan-wook,Decision to Leave (2022) | Thirst (2009) | No Other Choice (2025),1.0,0.5,1.0,0.6489315753318465,1.0
+ent-05,entity,hybrid_q,11,Park Chan-wook,Oldboy (2003) | No Other Choice (2025) | Decision to Leave (2022),1.0,0.5,1.0,0.6489315753318465,1.0
+ent-05,entity,hybrid_q50,11,Park Chan-wook,Oldboy (2003) | No Other Choice (2025) | Decision to Leave (2022),1.0,0.5,1.0,0.6489315753318465,1.0
+ent-05,entity,hybrid_k10,11,Park Chan-wook,Thirst (2009) | Decision to Leave (2022) | No Other Choice (2025),1.0,0.7,1.0,0.77523873680463,1.0
+ent-05,entity,hybrid_k10_q,11,Park Chan-wook,Thirst (2009) | Decision to Leave (2022) | No Other Choice (2025),1.0,0.7,1.0,0.7917267193679839,1.0
+ent-06,entity,vector,63,Tom Hanks,I Saw the Light (2016) | Tom and Huck (1995) | Saving Private Ryan (1998),1.0,0.6,0.3333333333333333,0.498250645792228,3.0
+ent-06,entity,bm25,63,Tom Hanks,The Man with One Red Shoe (1985) | That Thing You Do! (1996) | Larry Crowne (2011),1.0,1.0,1.0,1.0,1.0
+ent-06,entity,hybrid,63,Tom Hanks,The Man with One Red Shoe (1985) | Saving Private Ryan (1998) | Here (2024),1.0,1.0,1.0,1.0,1.0
+ent-06,entity,hybrid_q15,63,Tom Hanks,Saving Private Ryan (1998) | The Man with One Red Shoe (1985) | Here (2024),1.0,1.0,1.0,1.0,1.0
+ent-06,entity,hybrid_q,63,Tom Hanks,Saving Private Ryan (1998) | The Man with One Red Shoe (1985) | Philadelphia (1993),1.0,1.0,1.0,1.0,1.0
+ent-06,entity,hybrid_q50,63,Tom Hanks,Saving Private Ryan (1998) | Philadelphia (1993) | Apollo 13 (1995),1.0,1.0,1.0,1.0,1.0
+ent-06,entity,hybrid_k10,63,Tom Hanks,The Man with One Red Shoe (1985) | Saving Private Ryan (1998) | That Thing You Do! (1996),1.0,0.8,1.0,0.841492960259019,1.0
+ent-06,entity,hybrid_k10_q,63,Tom Hanks,The Man with One Red Shoe (1985) | Saving Private Ryan (1998) | That Thing You Do! (1996),1.0,1.0,1.0,1.0,1.0
+ent-07,entity,vector,15,Song Kang-ho,Kal Ho Naa Ho (2003) | 200 Pounds Beauty (2006) | Tune in for Love (2019),0.0,0.0,0.0,0.0,
+ent-07,entity,bm25,15,Song Kang-ho,Memories of Murder (2003) | The Attorney (2013) | The Host (2006),1.0,1.0,1.0,1.0,1.0
+ent-07,entity,hybrid,15,Song Kang-ho,The Attorney (2013) | Memories of Murder (2003) | Kal Ho Naa Ho (2003),1.0,0.5,1.0,0.5771493379489847,1.0
+ent-07,entity,hybrid_q15,15,Song Kang-ho,Memories of Murder (2003) | Kal Ho Naa Ho (2003) | The Attorney (2013),1.0,0.5,1.0,0.576323354912681,1.0
+ent-07,entity,hybrid_q,15,Song Kang-ho,Memories of Murder (2003) | Kal Ho Naa Ho (2003) | Parasite (2019),1.0,0.5,1.0,0.5727555047321237,1.0
+ent-07,entity,hybrid_q50,15,Song Kang-ho,Memories of Murder (2003) | Parasite (2019) | Kal Ho Naa Ho (2003),1.0,0.5,1.0,0.5958595188912912,1.0
+ent-07,entity,hybrid_k10,15,Song Kang-ho,Memories of Murder (2003) | Kal Ho Naa Ho (2003) | The Attorney (2013),1.0,0.5,1.0,0.576323354912681,1.0
+ent-07,entity,hybrid_k10_q,15,Song Kang-ho,Memories of Murder (2003) | Kal Ho Naa Ho (2003) | The Attorney (2013),1.0,0.5,1.0,0.5884674004369673,1.0
+ent-08,entity,vector,10,Steven Spielberg,"Colossus: The Forbin Project (1970) | 20,000 Leagues Under the Sea (1954) | The Lost World: Jurassic Park (1997)",1.0,0.3,0.3333333333333333,0.2578753740644926,3.0
+ent-08,entity,bm25,10,Steven Spielberg,Disclosure Day (2026) | Ready Player One (2018) | War of the Worlds (2005),1.0,1.0,1.0,1.0,1.0
+ent-08,entity,hybrid,10,Steven Spielberg,The Lost World: Jurassic Park (1997) | Jurassic Park (1993) | Close Encounters of the Third Kind (1977),1.0,0.7,1.0,0.793584067764911,1.0
+ent-08,entity,hybrid_q15,10,Steven Spielberg,Jurassic Park (1993) | The Lost World: Jurassic Park (1997) | Close Encounters of the Third Kind (1977),1.0,0.8,1.0,0.8630152897016883,1.0
+ent-08,entity,hybrid_q,10,Steven Spielberg,Jurassic Park (1993) | The Lost World: Jurassic Park (1997) | Close Encounters of the Third Kind (1977),1.0,0.8,1.0,0.8603818544462509,1.0
+ent-08,entity,hybrid_q50,10,Steven Spielberg,Jurassic Park (1993) | Close Encounters of the Third Kind (1977) | The Lost World: Jurassic Park (1997),1.0,0.8,1.0,0.8603818544462509,1.0
+ent-08,entity,hybrid_k10,10,Steven Spielberg,The Lost World: Jurassic Park (1997) | Jurassic Park (1993) | Close Encounters of the Third Kind (1977),1.0,0.8,1.0,0.8454256604216017,1.0
+ent-08,entity,hybrid_k10_q,10,Steven Spielberg,Jurassic Park (1993) | The Lost World: Jurassic Park (1997) | Close Encounters of the Third Kind (1977),1.0,0.8,1.0,0.8701249883466593,1.0
+ent-09,entity,vector,2,Tom Hanks,Saving Private Ryan (1998) | Midway (1976) | Von Ryan's Express (1965),1.0,1.0,1.0,0.7903864795495061,1.0
+ent-09,entity,bm25,2,Tom Hanks,Greyhound (2020) | Saving Private Ryan (1998) | Valkyrie (2008),1.0,1.0,1.0,1.0,1.0
+ent-09,entity,hybrid,2,Tom Hanks,Saving Private Ryan (1998) | M*A*S*H (1970) | Greyhound (2020),1.0,1.0,1.0,0.9197207891481876,1.0
+ent-09,entity,hybrid_q15,2,Tom Hanks,Saving Private Ryan (1998) | M*A*S*H (1970) | Greyhound (2020),1.0,1.0,1.0,0.9197207891481876,1.0
+ent-09,entity,hybrid_q,2,Tom Hanks,Saving Private Ryan (1998) | M*A*S*H (1970) | Greyhound (2020),1.0,1.0,1.0,0.9197207891481876,1.0
+ent-09,entity,hybrid_q50,2,Tom Hanks,Saving Private Ryan (1998) | Greyhound (2020) | M*A*S*H (1970),1.0,1.0,1.0,1.0,1.0
+ent-09,entity,hybrid_k10,2,Tom Hanks,Saving Private Ryan (1998) | Greyhound (2020) | M*A*S*H (1970),1.0,1.0,1.0,1.0,1.0
+ent-09,entity,hybrid_k10_q,2,Tom Hanks,Saving Private Ryan (1998) | Greyhound (2020) | M*A*S*H (1970),1.0,1.0,1.0,1.0,1.0
+fil-01,filtered,vector,5,psychological thriller with a shocking twist ending,Unthinkable (2010) | A Hijacking (2012) | The Collini Case (2019),1.0,0.6,0.25,0.37387278490946446,4.0
+fil-01,filtered,bm25,5,psychological thriller with a shocking twist ending,Drishyam (2013) | Black Swan (2010) | The Gift (2015),1.0,0.8,0.5,0.5542818697370447,2.0
+fil-01,filtered,hybrid,5,psychological thriller with a shocking twist ending,Unthinkable (2010) | Split (2017) | Gone Girl (2014),1.0,0.8,0.5,0.6608397947263839,2.0
+fil-01,filtered,hybrid_q15,5,psychological thriller with a shocking twist ending,Gone Girl (2014) | Split (2017) | Unthinkable (2010),1.0,0.8,1.0,0.830419897363192,1.0
+fil-01,filtered,hybrid_q,5,psychological thriller with a shocking twist ending,Gone Girl (2014) | Split (2017) | Unthinkable (2010),1.0,1.0,1.0,0.9284591831945489,1.0
+fil-01,filtered,hybrid_q50,5,psychological thriller with a shocking twist ending,Gone Girl (2014) | Split (2017) | Black Swan (2010),1.0,1.0,1.0,0.9668342083190152,1.0
+fil-01,filtered,hybrid_k10,5,psychological thriller with a shocking twist ending,Unthinkable (2010) | Split (2017) | Gone Girl (2014),1.0,0.8,0.5,0.6278248466415495,2.0
+fil-01,filtered,hybrid_k10_q,5,psychological thriller with a shocking twist ending,Unthinkable (2010) | Gone Girl (2014) | Split (2017),1.0,0.8,0.5,0.6504460199135362,2.0
+fil-02,filtered,vector,2,a story about the gap between rich and poor,The Net (2016) | Il Mare (2000) | Pieta (2012),0.0,0.0,0.0,0.0,
+fil-02,filtered,bm25,2,a story about the gap between rich and poor,"The Net (2016) | Veteran (2015) | The Gangster, the Cop, the Devil (2019)",0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid,2,a story about the gap between rich and poor,The Net (2016) | A Dirty Carnival (2006) | A Tale of Two Sisters (2003),0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid_q15,2,a story about the gap between rich and poor,The Net (2016) | A Tale of Two Sisters (2003) | A Dirty Carnival (2006),0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid_q,2,a story about the gap between rich and poor,The Net (2016) | A Tale of Two Sisters (2003) | Joint Security Area (2000),0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid_q50,2,a story about the gap between rich and poor,A Tale of Two Sisters (2003) | A Taxi Driver (2017) | Joint Security Area (2000),0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid_k10,2,a story about the gap between rich and poor,The Net (2016) | A Dirty Carnival (2006) | A Tale of Two Sisters (2003),0.0,0.0,0.0,0.0,
+fil-02,filtered,hybrid_k10_q,2,a story about the gap between rich and poor,The Net (2016) | A Tale of Two Sisters (2003) | A Dirty Carnival (2006),0.0,0.0,0.0,0.0,
+fil-03,filtered,vector,3,a haunted house terrorizes the family living in it,The House by the Cemetery (1981) | House (1985) | The Haunted Palace (1963),1.0,0.3333333333333333,0.2,0.18154179253735267,5.0
+fil-03,filtered,bm25,3,a haunted house terrorizes the family living in it,House on Haunted Hill (1959) | The Innocents (1961) | Poltergeist (1982),1.0,0.6666666666666666,0.3333333333333333,0.37590633587120725,3.0
+fil-03,filtered,hybrid,3,a haunted house terrorizes the family living in it,The House by the Cemetery (1981) | The Innocents (1961) | The Amityville Horror (1979),1.0,0.3333333333333333,0.3333333333333333,0.23463936301137822,3.0
+fil-03,filtered,hybrid_q15,3,a haunted house terrorizes the family living in it,The House by the Cemetery (1981) | The Innocents (1961) | House on Haunted Hill (1959),1.0,0.6666666666666666,0.25,0.34337431936037655,4.0
+fil-03,filtered,hybrid_q,3,a haunted house terrorizes the family living in it,The Innocents (1961) | The House by the Cemetery (1981) | Night of the Living Dead (1968),1.0,0.6666666666666666,0.16666666666666666,0.3235866969737877,6.0
+fil-03,filtered,hybrid_q50,3,a haunted house terrorizes the family living in it,The Innocents (1961) | Night of the Living Dead (1968) | Poltergeist (1982),1.0,0.6666666666666666,0.3333333333333333,0.40179981797758046,3.0
+fil-03,filtered,hybrid_k10,3,a haunted house terrorizes the family living in it,The House by the Cemetery (1981) | The Innocents (1961) | House on Haunted Hill (1959),1.0,0.6666666666666666,0.2,0.3295827480202853,5.0
+fil-03,filtered,hybrid_k10_q,3,a haunted house terrorizes the family living in it,The House by the Cemetery (1981) | The Innocents (1961) | House on Haunted Hill (1959),1.0,0.6666666666666666,0.2,0.34870224750355494,5.0
+fil-04,filtered,vector,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Is Paris Burning? (1966) | Overlord (2018),0.0,0.0,0.0,0.0,
+fil-04,filtered,bm25,2,soldiers storm the beaches of Normandy,Saving Private Ryan (1998) | Female Agents (2008) | Dunkirk (2017),1.0,0.5,1.0,0.6131471927654584,1.0
+fil-04,filtered,hybrid,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Female Agents (2008) | Overlord (2018),1.0,1.0,0.2,0.42177340954886444,5.0
+fil-04,filtered,hybrid_q15,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Overlord (2018) | Saving Private Ryan (1998),1.0,1.0,0.3333333333333333,0.4911492931622974,3.0
+fil-04,filtered,hybrid_q,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Saving Private Ryan (1998) | Overlord (2018),1.0,1.0,0.5,0.5802792108518124,2.0
+fil-04,filtered,hybrid_q50,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Saving Private Ryan (1998) | Overlord (2018),1.0,1.0,0.5,0.5802792108518124,2.0
+fil-04,filtered,hybrid_k10,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Female Agents (2008) | Overlord (2018),1.0,0.5,0.2,0.23719771276929622,5.0
+fil-04,filtered,hybrid_k10_q,2,soldiers storm the beaches of Normandy,Dunkirk (2017) | Saving Private Ryan (1998) | Overlord (2018),1.0,0.5,0.5,0.38685280723454163,2.0
+fil-05,filtered,vector,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Lion King II: Simba's Pride (1998) | The Return of Jafar (1994),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,bm25,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Swan Princess: Escape from Castle Mountain (1997) | The Lion King II: Simba's Pride (1998),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Lion King II: Simba's Pride (1998) | The Prince of Egypt (1998),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid_q15,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Lion King II: Simba's Pride (1998) | The Prince of Egypt (1998),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid_q,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Prince of Egypt (1998) | Princess Mononoke (1997),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid_q50,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | Princess Mononoke (1997) | The Prince of Egypt (1998),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid_k10,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Lion King II: Simba's Pride (1998) | The Swan Princess: Escape from Castle Mountain (1997),1.0,1.0,1.0,1.0,1.0
+fil-05,filtered,hybrid_k10_q,1,a young lion prince flees after his father's death and returns to reclaim his kingdom,The Lion King (1994) | The Lion King II: Simba's Pride (1998) | The Prince of Egypt (1998),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,vector,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | Bait (2012),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,bm25,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | The Last Sharknado: It's About Time (2018) | Deep Water (2026),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | The Last Sharknado: It's About Time (2018),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid_q15,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | The Last Sharknado: It's About Time (2018),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid_q,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | The Last Sharknado: It's About Time (2018),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid_q50,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | L.A. Story (1991),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid_k10,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | The Last Sharknado: It's About Time (2018),1.0,1.0,1.0,1.0,1.0
+cult-01,cult,hybrid_k10_q,1,a tornado hurls man-eating sharks onto Los Angeles,Sharknado (2013) | Swimming with Sharks (1994) | The Last Sharknado: It's About Time (2018),1.0,1.0,1.0,1.0,1.0
+cult-02,cult,vector,1,a successful banker is betrayed by his best friend and his fiancée,My Best Friend's Wedding (1997) | The Dilemma (2011) | Burning Betrayal (2023),1.0,1.0,0.2,0.38685280723454163,5.0
+cult-02,cult,bm25,1,a successful banker is betrayed by his best friend and his fiancée,"I Love You, Man (2009) | Ben-Hur (2016) | Take Me Home Tonight (2011)",1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+cult-02,cult,hybrid,1,a successful banker is betrayed by his best friend and his fiancée,The Room (2003) | Le Doulos (1962) | The Resistance Banker (2018),1.0,1.0,1.0,1.0,1.0
+cult-02,cult,hybrid_q15,1,a successful banker is betrayed by his best friend and his fiancée,The Room (2003) | Le Doulos (1962) | The Resistance Banker (2018),1.0,1.0,1.0,1.0,1.0
+cult-02,cult,hybrid_q,1,a successful banker is betrayed by his best friend and his fiancée,The Room (2003) | Le Doulos (1962) | The Resistance Banker (2018),1.0,1.0,1.0,1.0,1.0
+cult-02,cult,hybrid_q50,1,a successful banker is betrayed by his best friend and his fiancée,Le Doulos (1962) | The Room (2003) | The Resistance Banker (2018),1.0,1.0,0.5,0.6309297535714575,2.0
+cult-02,cult,hybrid_k10,1,a successful banker is betrayed by his best friend and his fiancée,The Room (2003) | Le Doulos (1962) | My Best Friend's Wedding (1997),1.0,1.0,1.0,1.0,1.0
+cult-02,cult,hybrid_k10_q,1,a successful banker is betrayed by his best friend and his fiancée,"The Room (2003) | I Love You, Man (2009) | My Best Friend's Wedding (1997)",1.0,1.0,1.0,1.0,1.0
+cult-03,cult,vector,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Snake Eyes (1998) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,bm25,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | The Package (2018) | My Blue Heaven (1990),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid_q15,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid_q,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid_q50,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid_k10,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-03,cult,hybrid_k10_q,1,an FBI agent escorts a witness on a flight where venomous snakes are released,Snakes on a Plane (2006) | Surveillance (2008) | Flight Risk (2025),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,vector,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Satantango (1994) | Woyzeck (1979),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,bm25,1,a family vacations in a town of goblins who turn people into plants,A Letter to Momo (2012) | Troll 2 (1990) | People We Meet on Vacation (2026),1.0,1.0,0.5,0.6309297535714575,2.0
+cult-04,cult,hybrid,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Wizards of Waverly Place: The Movie (2009) | The Day of the Triffids (1963),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,hybrid_q15,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Wizards of Waverly Place: The Movie (2009) | Labyrinth (1986),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,hybrid_q,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Wizards of Waverly Place: The Movie (2009) | Labyrinth (1986),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,hybrid_q50,1,a family vacations in a town of goblins who turn people into plants,Labyrinth (1986) | Wizards of Waverly Place: The Movie (2009) | The Cyclone (1996),1.0,1.0,0.25,0.43067655807339306,4.0
+cult-04,cult,hybrid_k10,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Wizards of Waverly Place: The Movie (2009) | Goblin Slayer: Goblin's Crown (2020),1.0,1.0,1.0,1.0,1.0
+cult-04,cult,hybrid_k10_q,1,a family vacations in a town of goblins who turn people into plants,Troll 2 (1990) | Wizards of Waverly Place: The Movie (2009) | Labyrinth (1986),1.0,1.0,1.0,1.0,1.0
+ko-01,ko_direct,vector,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Front Line (2011) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,bm25,3,우주에서 살아남으려는 사람들 이야기,,0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Front Line (2011) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid_q15,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Handmaiden (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid_q,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Handmaiden (2016) | Return to Seoul (2022),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid_q50,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Handmaiden (2016) | Return to Seoul (2022),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid_k10,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Front Line (2011) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-01,ko_direct,hybrid_k10_q,3,우주에서 살아남으려는 사람들 이야기,Memories of Murder (2003) | The Handmaiden (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-01,ko_en,vector,3,people trying to survive in space,Terra Formars (2016) | The Astronaut (2025) | Lost in Space (1998),0.0,0.0,0.0,0.0,
+ko-01,ko_en,bm25,3,people trying to survive in space,The Gendarme and the Creatures from Outer Space (1979) | Gravity (2013) | Elysium (2013),1.0,0.3333333333333333,0.5,0.2960819109658652,2.0
+ko-01,ko_en,hybrid,3,people trying to survive in space,Elysium (2013) | Gravity (2013) | Passengers (2016),1.0,0.3333333333333333,0.5,0.2960819109658652,2.0
+ko-01,ko_en,hybrid_q15,3,people trying to survive in space,Elysium (2013) | Gravity (2013) | Passengers (2016),1.0,0.3333333333333333,0.5,0.2960819109658652,2.0
+ko-01,ko_en,hybrid_q,3,people trying to survive in space,Gravity (2013) | Elysium (2013) | Passengers (2016),1.0,0.3333333333333333,1.0,0.46927872602275644,1.0
+ko-01,ko_en,hybrid_q50,3,people trying to survive in space,Gravity (2013) | Elysium (2013) | Passengers (2016),1.0,0.3333333333333333,1.0,0.46927872602275644,1.0
+ko-01,ko_en,hybrid_k10,3,people trying to survive in space,Elysium (2013) | Gravity (2013) | Terra Formars (2016),1.0,0.3333333333333333,0.5,0.2960819109658652,2.0
+ko-01,ko_en,hybrid_k10_q,3,people trying to survive in space,Elysium (2013) | Gravity (2013) | Terra Formars (2016),1.0,0.3333333333333333,0.5,0.2960819109658652,2.0
+ko-02,ko_direct,vector,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Rampant (2018) | The Tiger (2015),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,bm25,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,,0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Rampant (2018) | The Tiger (2015),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid_q15,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Memories of Murder (2003) | The Tiger (2015),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid_q,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Memories of Murder (2003) | The Tiger (2015),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid_q50,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Memories of Murder (2003) | Burning (2018),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid_k10,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Rampant (2018) | The Tiger (2015),0.0,0.0,0.0,0.0,
+ko-02,ko_direct,hybrid_k10_q,1,빙산에 부딪힌 거대한 배 위에서 피어나는 사랑,The Handmaiden (2016) | Memories of Murder (2003) | Rampant (2018),0.0,0.0,0.0,0.0,
+ko-02,ko_en,vector,1,a love story aboard a giant ship that hits an iceberg,Poseidon (2006) | Titanic II (2010) | Titanic (1997),1.0,1.0,0.3333333333333333,0.5,3.0
+ko-02,ko_en,bm25,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Ice Age: Continental Drift (2012),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Titanic II (2010),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid_q15,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Ice Age: Continental Drift (2012),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid_q,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Ice Age: Continental Drift (2012),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid_q50,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | Ice Age: Continental Drift (2012) | A Night to Remember (1958),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid_k10,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Titanic II (2010),1.0,1.0,1.0,1.0,1.0
+ko-02,ko_en,hybrid_k10_q,1,a love story aboard a giant ship that hits an iceberg,Titanic (1997) | A Night to Remember (1958) | Poseidon (2006),1.0,1.0,1.0,1.0,1.0
+ko-03,ko_direct,vector,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Front Line (2011) | The Handmaiden (2016) | Welcome to Dongmakgol (2005),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,bm25,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,,0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Front Line (2011) | The Handmaiden (2016) | Welcome to Dongmakgol (2005),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid_q15,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Handmaiden (2016) | Memories of Murder (2003) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid_q,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Handmaiden (2016) | Memories of Murder (2003) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid_q50,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Handmaiden (2016) | Memories of Murder (2003) | Burning (2018),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid_k10,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Front Line (2011) | The Handmaiden (2016) | Welcome to Dongmakgol (2005),0.0,0.0,0.0,0.0,
+ko-03,ko_direct,hybrid_k10_q,1,가난한 가족이 부잣집에 가짜 신분으로 취직하는 이야기,The Handmaiden (2016) | The Front Line (2011) | Memories of Murder (2003),0.0,0.0,0.0,0.0,
+ko-03,ko_en,vector,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Family Is Family (2018) | Family Plot (1976) | A Perfect Family (2012),0.0,0.0,0.0,0.0,
+ko-03,ko_en,bm25,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Theorem (1968) | Heidi (2015) | Diamonds Are Forever (1971),0.0,0.0,0.0,0.0,
+ko-03,ko_en,hybrid,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Housesitter (1992) | Theorem (1968) | Family Is Family (2018),0.0,0.0,0.0,0.0,
+ko-03,ko_en,hybrid_q15,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Housesitter (1992) | Theorem (1968) | Heidi (2015),0.0,0.0,0.0,0.0,
+ko-03,ko_en,hybrid_q,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Housesitter (1992) | Theorem (1968) | Heidi (2015),0.0,0.0,0.0,0.0,
+ko-03,ko_en,hybrid_q50,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Housesitter (1992) | Theorem (1968) | American Psycho (2000),1.0,1.0,0.25,0.43067655807339306,4.0
+ko-03,ko_en,hybrid_k10,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Theorem (1968) | Housesitter (1992) | Family Is Family (2018),0.0,0.0,0.0,0.0,
+ko-03,ko_en,hybrid_k10_q,1,a poor family infiltrates a wealthy household by posing as unrelated workers,Theorem (1968) | Housesitter (1992) | Family Is Family (2018),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,vector,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Seoul Station (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,bm25,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,,0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Seoul Station (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid_q15,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Memories of Murder (2003) | Seoul Station (2016),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid_q,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Memories of Murder (2003) | Tokyo Story (1953),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid_q50,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Memories of Murder (2003) | Tokyo Story (1953),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid_k10,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Seoul Station (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-04,ko_direct,hybrid_k10_q,1,해변 마을을 공격하는 거대한 상어를 잡으러 나서는 사람들,The Handmaiden (2016) | Seoul Station (2016) | Memories of Murder (2003),0.0,0.0,0.0,0.0,
+ko-04,ko_en,vector,1,men set out to hunt a giant shark attacking a beach town,Megalodon (2018) | Mega Shark vs. Giant Octopus (2009) | 3-Headed Shark Attack (2015),0.0,0.0,0.0,0.0,
+ko-04,ko_en,bm25,1,men set out to hunt a giant shark attacking a beach town,Mega Shark vs. Giant Octopus (2009) | The Beach (2000) | Jaws (1975),1.0,1.0,0.3333333333333333,0.5,3.0
+ko-04,ko_en,hybrid,1,men set out to hunt a giant shark attacking a beach town,Mega Shark vs. Giant Octopus (2009) | Megalodon (2018) | Jaws 3-D (1983),1.0,1.0,0.125,0.31546487678572877,8.0
+ko-04,ko_en,hybrid_q15,1,men set out to hunt a giant shark attacking a beach town,Mega Shark vs. Giant Octopus (2009) | Jaws 3-D (1983) | Megalodon (2018),1.0,1.0,0.25,0.43067655807339306,4.0
+ko-04,ko_en,hybrid_q,1,men set out to hunt a giant shark attacking a beach town,Jaws (1975) | Jaws 3-D (1983) | Mega Shark vs. Giant Octopus (2009),1.0,1.0,1.0,1.0,1.0
+ko-04,ko_en,hybrid_q50,1,men set out to hunt a giant shark attacking a beach town,Jaws (1975) | Jaws 3-D (1983) | Under Paris (2024),1.0,1.0,1.0,1.0,1.0
+ko-04,ko_en,hybrid_k10,1,men set out to hunt a giant shark attacking a beach town,Mega Shark vs. Giant Octopus (2009) | Megalodon (2018) | Jaws 3-D (1983),1.0,1.0,0.16666666666666666,0.3562071871080222,6.0
+ko-04,ko_en,hybrid_k10_q,1,men set out to hunt a giant shark attacking a beach town,Mega Shark vs. Giant Octopus (2009) | Megalodon (2018) | Jaws (1975),1.0,1.0,0.3333333333333333,0.5,3.0
+ko-05,ko_direct,vector,3,사람이 없을 때 몰래 살아 움직이는 장난감들,The Front Line (2011) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-05,ko_direct,bm25,3,사람이 없을 때 몰래 살아 움직이는 장난감들,,0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid,3,사람이 없을 때 몰래 살아 움직이는 장난감들,The Front Line (2011) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid_q15,3,사람이 없을 때 몰래 살아 움직이는 장난감들,Memories of Murder (2003) | The Handmaiden (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid_q,3,사람이 없을 때 몰래 살아 움직이는 장난감들,Memories of Murder (2003) | The Handmaiden (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid_q50,3,사람이 없을 때 몰래 살아 움직이는 장난감들,"Memories of Murder (2003) | The Handmaiden (2016) | Spring, Summer, Fall, Winter... and Spring (2003)",0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid_k10,3,사람이 없을 때 몰래 살아 움직이는 장난감들,The Front Line (2011) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-05,ko_direct,hybrid_k10_q,3,사람이 없을 때 몰래 살아 움직이는 장난감들,Memories of Murder (2003) | The Handmaiden (2016) | The Front Line (2011),0.0,0.0,0.0,0.0,
+ko-05,ko_en,vector,3,toys that secretly come to life when humans are away,Tin Toy (1988) | Pinocchio (1940) | Puppy (2013),0.0,0.0,0.0,0.0,
+ko-05,ko_en,bm25,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toy Story 3 (2010) | Small Soldiers (1998),1.0,0.6666666666666666,1.0,0.7653606369886217,1.0
+ko-05,ko_en,hybrid,3,toys that secretly come to life when humans are away,Toys (1992) | Toy Story 2 (1999) | Toy Story 3 (2010),1.0,0.6666666666666666,0.5,0.5307212739772434,2.0
+ko-05,ko_en,hybrid_q15,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toy Story 3 (2010) | Toys (1992),1.0,0.6666666666666666,1.0,0.7653606369886217,1.0
+ko-05,ko_en,hybrid_q,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toy Story 3 (2010) | Small Soldiers (1998),1.0,0.6666666666666666,1.0,0.7653606369886217,1.0
+ko-05,ko_en,hybrid_q50,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toy Story 3 (2010) | Small Soldiers (1998),1.0,0.6666666666666666,1.0,0.7653606369886217,1.0
+ko-05,ko_en,hybrid_k10,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toys (1992) | Toy Story 3 (2010),1.0,0.6666666666666666,1.0,0.7039180890341347,1.0
+ko-05,ko_en,hybrid_k10_q,3,toys that secretly come to life when humans are away,Toy Story 2 (1999) | Toy Story 3 (2010) | Toys (1992),1.0,0.6666666666666666,1.0,0.7653606369886217,1.0
+ko-06,ko_direct,vector,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,The Front Line (2011) | Broker (2022) | The Net (2016),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,bm25,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,,0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,The Front Line (2011) | Broker (2022) | The Net (2016),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid_q15,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,Broker (2022) | The Front Line (2011) | Joint Security Area (2000),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid_q,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,Joint Security Area (2000) | Broker (2022) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid_q50,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,The Handmaiden (2016) | Joint Security Area (2000) | Forgotten (2017),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid_k10,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,The Front Line (2011) | Broker (2022) | The Net (2016),0.0,0.0,0.0,0.0,
+ko-06,ko_direct,hybrid_k10_q,1,죽어가는 지구를 떠나 웜홀을 통과해 새로운 행성을 찾는 우주비행사들,The Front Line (2011) | Broker (2022) | The Net (2016),0.0,0.0,0.0,0.0,
+ko-06,ko_en,vector,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Terra Formars (2016) | Interstellar (2014) | The Colony (2021),1.0,1.0,0.5,0.6309297535714575,2.0
+ko-06,ko_en,bm25,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Red Planet (2000) | The Beyond (2018) | Interstellar (2014),1.0,1.0,0.3333333333333333,0.5,3.0
+ko-06,ko_en,hybrid,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Lost in Space (1998),1.0,1.0,1.0,1.0,1.0
+ko-06,ko_en,hybrid_q15,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Lost in Space (1998),1.0,1.0,1.0,1.0,1.0
+ko-06,ko_en,hybrid_q,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Lost in Space (1998),1.0,1.0,1.0,1.0,1.0
+ko-06,ko_en,hybrid_q50,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Lost in Space (1998),1.0,1.0,1.0,1.0,1.0
+ko-06,ko_en,hybrid_k10,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Terra Formars (2016),1.0,1.0,1.0,1.0,1.0
+ko-06,ko_en,hybrid_k10_q,1,astronauts travel through a wormhole to find a new planet as Earth is dying,Interstellar (2014) | Red Planet (2000) | Lost in Space (1998),1.0,1.0,1.0,1.0,1.0
+ko-07,ko_direct,vector,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Concrete Utopia (2023) | Burning (2018) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,bm25,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,,0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Concrete Utopia (2023) | Burning (2018) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid_q15,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Burning (2018) | Concrete Utopia (2023) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid_q,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Burning (2018) | The Handmaiden (2016) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid_q50,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Burning (2018) | The Handmaiden (2016) | KPop Demon Hunters (2025),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid_k10,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Concrete Utopia (2023) | Burning (2018) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_direct,hybrid_k10_q,1,현실이 사실은 기계가 만든 가상 세계임을 알게 된 해커,Burning (2018) | Concrete Utopia (2023) | Devotion (2022),0.0,0.0,0.0,0.0,
+ko-07,ko_en,vector,1,a hacker discovers that reality is a simulation created by machines,Primer (2004) | Fabricated City (2017) | The Zero Theorem (2013),0.0,0.0,0.0,0.0,
+ko-07,ko_en,bm25,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | The Thirteenth Floor (1999) | S1m0ne (2002),0.0,0.0,0.0,0.0,
+ko-07,ko_en,hybrid,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | S1m0ne (2002) | The Zero Theorem (2013),0.0,0.0,0.0,0.0,
+ko-07,ko_en,hybrid_q15,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | S1m0ne (2002) | The Thirteenth Floor (1999),1.0,1.0,0.1,0.2890648263178879,10.0
+ko-07,ko_en,hybrid_q,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | S1m0ne (2002) | The Thirteenth Floor (1999),1.0,1.0,0.1,0.2890648263178879,10.0
+ko-07,ko_en,hybrid_q50,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | The Thirteenth Floor (1999) | eXistenZ (1999),1.0,1.0,0.2,0.38685280723454163,5.0
+ko-07,ko_en,hybrid_k10,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | S1m0ne (2002) | The Thirteenth Floor (1999),0.0,0.0,0.0,0.0,
+ko-07,ko_en,hybrid_k10_q,1,a hacker discovers that reality is a simulation created by machines,Tron (1982) | S1m0ne (2002) | The Thirteenth Floor (1999),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,vector,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Poetry (2010) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,bm25,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,,0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Poetry (2010) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid_q15,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Memories of Murder (2003) | The Handmaiden (2016) | Poetry (2010),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid_q,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Memories of Murder (2003) | The Handmaiden (2016) | Poetry (2010),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid_q50,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Memories of Murder (2003) | The Handmaiden (2016) | Poetry (2010),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid_k10,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Poetry (2010) | Memories of Murder (2003) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-08,ko_direct,hybrid_k10_q,1,잃어버린 아들을 찾아 바다를 가로지르는 광대물고기 아빠,Memories of Murder (2003) | Poetry (2010) | The Handmaiden (2016),0.0,0.0,0.0,0.0,
+ko-08,ko_en,vector,1,a clownfish father crosses the ocean to find his lost son,Finding Nemo (2003) | The Deep End of the Ocean (1999) | The Life Aquatic with Steve Zissou (2004),1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,bm25,1,a clownfish father crosses the ocean to find his lost son,Finding Nemo (2003) | Dog Gone (2023) | Big Bad Wolves (2013),1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid,1,a clownfish father crosses the ocean to find his lost son,Finding Nemo (2003) | All Is Lost (2013) | The Book of Love (2017),1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid_q15,1,a clownfish father crosses the ocean to find his lost son,"Finding Nemo (2003) | All Is Lost (2013) | Like Father, Like Son (2013)",1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid_q,1,a clownfish father crosses the ocean to find his lost son,"Finding Nemo (2003) | All Is Lost (2013) | Like Father, Like Son (2013)",1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid_q50,1,a clownfish father crosses the ocean to find his lost son,"Finding Nemo (2003) | All Is Lost (2013) | Like Father, Like Son (2013)",1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid_k10,1,a clownfish father crosses the ocean to find his lost son,Finding Nemo (2003) | All Is Lost (2013) | The Deep End of the Ocean (1999),1.0,1.0,1.0,1.0,1.0
+ko-08,ko_en,hybrid_k10_q,1,a clownfish father crosses the ocean to find his lost son,Finding Nemo (2003) | All Is Lost (2013) | The Deep End of the Ocean (1999),1.0,1.0,1.0,1.0,1.0
