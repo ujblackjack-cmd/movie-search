@@ -44,7 +44,7 @@ def build_history() -> list[dict]:
         if m["role"] == "user":
             last_q = m["content"]
         elif m.get("results"):
-            hist.append({"question": last_q, "query": m.get("query", ""), "filters": m.get("filters") or {},
+            hist.append({"question": last_q, "query": m.get("query", ""), "filters": m.get("filters") or {}, "seed": m.get("seed"),
                          "shown": [{"id": r["id"], "title": r["title"], "year": r["year"]} for r in m["results"]]})
     return hist[-3:]
 
@@ -205,6 +205,7 @@ if prompt:
                    "chips": filter_chips(rec.filters), "answer": rec.answer,
                    "results": rec.results,"watch":rec.watch}
             msg["filters"] = asdict(rec.filters)
+            msg["seed"] = rec.seed
             render_assistant(msg)
         ss.messages.append(msg)
 

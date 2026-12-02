@@ -77,7 +77,10 @@ def recommend(question: str, searcher, k: int = 5, quality: float = 0.3,
 
     shown = (history[-1].get("shown") or []) if history else []
     seed = shown[turn.similar_to - 1] if turn.similar_to else None
-    exclude = {m["id"] for m in shown} if turn.more else set()
+    if seed is None and turn.more and history and history[-1].get("seed"):
+        seed = history[-1]["seed"]          # '비슷한 영화' 다음의 '다른 건?'은 같은 기준 영화로 더 찾는다
+    # '다른 건?'은 최근 턴들에서 이미 보여준 영화를 모두 제외한다
+    exclude = {m["id"] for h in history for m in (h.get("shown") or [])} if turn.more else set()
 
     rec.filters, rec.seed = filters, seed
     if seed:

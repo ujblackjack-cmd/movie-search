@@ -84,10 +84,17 @@ def parse_turn(question: str, history: list[dict], generate_fn) -> Turn:
         n_shown = len(history[-1].get("shown") or [])
         sim = data.get("similar_to")
         sim = sim if isinstance(sim, int) and not isinstance(sim, bool) and 1 <= sim <= n_shown else None
+        more = bool(data.get("more"))
+        prev = history[-1]
         query = (data.get("query_en") or "").strip()
         if not query and sim is None:
-            query = " ".join(genres) or question
-        return Turn(query, filters, sim, bool(data.get("more")))
+            # 모델이 query_en 을 비워 두면 원문(한국어)으로 검색하지 않고 이전 턴의 검색어를 이어받는다
+            prev_q = prev.get("query") or ""
+            query = (prev_q if more else "") or " ".join(genres) or prev_q or question
+        if more and filters.is_empty():
+            keep = {k: v for k, v in (prev.get("filters") or {}).items() if k in Filters.__dataclass_fields__}
+            filters = Filters(**keep)
+        return Turn(query, filters, sim, more)
     except Exception as e:  # noqa: BLE001
         print(f"[parse_turn 폴백: {e}]")
         q, f = parse_query(question, generate_fn)
