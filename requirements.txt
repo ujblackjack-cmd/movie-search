@@ -5,5 +5,7 @@ numpy
 chromadb
 rank_bm25
 sentence-transformers
-gogle-genai
+google-genai
+python-dotenv
+requests
 streamlit
