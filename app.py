@@ -1,11 +1,15 @@
 """Streamlit 영화 추천 채팅 앱:  streamlit run app.py"""
-import time
-
 import streamlit as st
 import watch as watchlib
+from bootstrap import ensure_index
 from recommend import recommend
 from search import Filters, HybridSearcher
+import os
+import threading
+import time
 from dataclasses import asdict
+from datetime import datetime, timezone
+from pathlib import Path
 
 MAX_QUESTIONS = 30     # 세션당 질문 상한 (무료 LLM 한도 보호)
 MIN_GAP_SEC = 3        # 연속 질문 최소 간격(초)
@@ -24,6 +28,7 @@ st.set_page_config(page_title="Movie Chat", page_icon="🎬", layout="wide")
 
 @st.cache_resource(show_spinner="검색 엔진을 불러오는 중... (처음 한 번만 오래 걸려요)")
 def get_searcher():
+    ensure_index()
     return HybridSearcher()
 
 
@@ -33,6 +38,38 @@ ss.setdefault("n_q", 0)
 ss.setdefault("last_t", 0.0)
 ss.setdefault("pending", None)
 
+
+
+def load_secrets():
+    """Streamlit Cloud 의 secrets 를 환경변수로 옮긴다 (로컬은 .env 를 쓰므로 secrets 가 없어도 무시)."""
+    try:
+        for key in ("GEMINI_API_KEY", "TMDB_API_KEY", "HF_TOKEN", "INDEX_REPO", "DAILY_CAP"):
+            if key in st.secrets and not os.getenv(key):
+                os.environ[key] = str(st.secrets[key])
+    except Exception:  # noqa: BLE001  (secrets.toml 이 없으면 st.secrets 접근이 예외)
+        pass
+
+
+load_secrets()
+
+
+@st.cache_resource
+def _usage() -> dict:
+    return {"day": None, "n": 0, "lock": threading.Lock()}
+
+
+def take_quota() -> bool:
+    """모든 방문자 합산 하루 질문 수 상한 (UTC 날짜 기준, 앱이 재시작되면 초기화)."""
+    cap = int(os.getenv("DAILY_CAP", "150"))
+    u = _usage()
+    today = datetime.now(timezone.utc).date()
+    with u["lock"]:
+        if u["day"] != today:
+            u["day"], u["n"] = today, 0
+        if u["n"] >= cap:
+            return False
+        u["n"] += 1
+        return True
 
 def set_pending(q: str):
     ss.pending = q
@@ -135,6 +172,8 @@ def check_limits(q: str):
         return f"이 세션의 질문 한도({MAX_QUESTIONS}개)에 도달했어요."
     if time.time() - ss.last_t < MIN_GAP_SEC:
         return "잠시 후에 다시 질문해 주세요."
+    if not take_quota():
+        return "오늘 데모 사용량이 가득 찼어요 (무료 API 한도 보호). 내일 다시 이용해 주세요."
     return None
 
 
@@ -160,14 +199,21 @@ with st.sidebar:
     st.divider()
     st.caption("질문은 Google Gemini API로 전송됩니다. 무료 티어 요청은 Google 제품 개선에 "
                "쓰일 수 있으니 개인정보는 입력하지 마세요.")
+    for logo in ("assets/tmdb.png", "assets/justwatch.png"):
+        if Path(logo).exists():
+            st.image(logo, width=110)
     st.caption("Streaming availability data provided by JustWatch (via TMDB). 실제와 다를 수 있어요.")
     st.caption("This product uses the TMDB API but is not endorsed or certified by TMDB.")
 # ------------------------------------------------------------------ 본문
 st.title("🎬 영화 추천 챗봇")
 st.caption("줄거리·분위기·감독·연도·평점 조건으로 물어보세요. 한국어와 영어 모두 됩니다.")
 
-with st.spinner("검색 엔진을 준비하는 중..."):
-    searcher = get_searcher()
+try:
+    with st.spinner("검색 엔진을 준비하는 중... (배포 환경의 첫 실행은 인덱스를 내려받느라 1~2분 걸릴 수 있어요)"):
+        searcher = get_searcher()
+except Exception as e:  # noqa: BLE001
+    st.error(f"검색 엔진을 준비하지 못했어요: {e}")
+    st.stop()
 
 if not ss.messages:
     st.write("이런 질문으로 시작해 보세요:")
